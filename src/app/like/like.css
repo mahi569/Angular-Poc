@@ -1,0 +1,33 @@
+.liked {
+    display: flex;
+    align-items: center;   /* vertically align */
+    gap: 10px;             /* space between button and p */
+
+
+button {
+    color: pink;
+    cursor: pointer;
+    border: none;
+}
+
+p{
+    margin-top: 20px;
+}
+}
+
+.unliked {
+    display: flex;
+    align-items: center;   /* vertically align */
+    gap: 10px;             /* space between button and p */
+
+
+button {
+    color: grey;
+    cursor: pointer;
+      border: none;
+}
+
+p{
+    margin-top: 20px;
+}
+}
