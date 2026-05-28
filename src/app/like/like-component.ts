@@ -1,8 +1,9 @@
 import { Component , Input, Output, EventEmitter } from '@angular/core';
-
+import { CommonModule } from '@angular/common';
+ 
 @Component({
   selector: 'app-like',
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './like.html',
   styleUrls:['./like.css'],
   standalone:true,
