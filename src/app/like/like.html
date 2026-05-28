@@ -1,5 +1,5 @@
 <!-- <p>like works!</p> -->
-<div class="{{ likeclass }}">
+<div [ngClass]="isLiked ? 'liked' : 'unliked'">
   <button class="btn bi bi-heart-fill" (click)="onclick()"></button>
-  <p>{{ Likes }} total likes</p>
+  <p>{{ Likes }}.</p>
 </div>
